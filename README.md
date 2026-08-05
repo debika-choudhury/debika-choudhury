@@ -2,55 +2,59 @@
 
 ## AI/ML Engineer | Data Engineer | Data Analyst
 
-I recently graduated with a Master's in Applied Data Intelligence from San Jose State University. I enjoy building AI-powered applications, scalable data pipelines, and machine learning solutions that solve real-world problems.
+I recently graduated with a Master's in Applied Data Intelligence from San Jose State University. With over six years of professional experience in analytics and data engineering, I now focus on building AI-powered applications, scalable data platforms, and machine learning solutions that solve real-world problems.
 
 ---
 
 ## 👩‍💻 About Me
 
 - 🎓 MS in Applied Data Intelligence, San Jose State University
-- 💼 6+ years of experience in Analytics and Data Engineering
-- 🤖 Interested in AI, Machine Learning, Large Language Models, and Data Engineering
+- 💼 6+ years of professional experience in Analytics, Data Engineering, and Business Intelligence
+- 🤖 Building AI, Machine Learning, Large Language Model, and Data Engineering solutions
 - ☁️ Experience with AWS, Spark, Snowflake, Airflow, dbt, and Docker
-- 🌱 Currently exploring production AI systems and autonomous agents
+- 🌱 Passionate about production AI systems, autonomous agents, and scalable data platforms
 
 ---
 
 ## 🛠 Technical Skills
 
-### Languages
-Python • SQL
+### Programming
+Python • SQL • Git
 
 ### AI & Machine Learning
-PyTorch • Transformers • Deep Learning • NLP • Computer Vision • Scikit-learn
+PyTorch • Scikit-learn • Pandas • NumPy • Transformers • Deep Learning • NLP • Computer Vision
 
 ### LLM Engineering
-LoRA • RAG • LangChain • LangGraph • Hugging Face • vLLM
+LoRA • QLoRA • RAG • LangChain • LangGraph • Hugging Face • vLLM
 
 ### Data Engineering
-Apache Spark • Airflow • dbt • Snowflake • AWS S3 • ETL
+Apache Spark • Snowflake • Airflow • dbt • AWS S3 • ETL
 
 ### Cloud & DevOps
-AWS • Docker • Kubernetes
+AWS (EC2, Lambda, S3) • Docker
 
-### Analytics
+### Visualization
 Tableau • Power BI • Apache Superset
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 Multi-Agent Autonomous Workforce Assistant
-Production-ready AI assistant integrating Slack, Jira, Gmail, and Google Calendar using fine-tuned LLMs, RAG, AWS Lambda, and LangGraph.
+- 🤖 Multi-Agent Autonomous Workforce Assistant
+- 🧠 Brain Tumor Segmentation using Meta-Learning
+- 🎾 Tennis Analytics Data Warehouse
+- 🐦 BirdCLEF 2026 Audio Classification
 
-### 🧠 Brain Tumor Segmentation using Meta-Learning
-Deep learning project using U-Net and MAML for MRI brain tumor segmentation.
+---
 
-### 🎾 Tennis Analytics Data Warehouse
-Cloud data warehouse built using Airflow, dbt, Snowflake, AWS S3, and Apache Superset.
+## 🎯 Current Interests
 
-### 🐦 BirdCLEF 2026 Audio Classification
-Deep learning project for bird sound recognition using PyTorch.
+- AI/ML Engineering
+- Large Language Models (LLMs)
+- Multi-Agent AI Systems
+- Data Engineering
+- Cloud AI
+- MLOps
 
 ---
 
