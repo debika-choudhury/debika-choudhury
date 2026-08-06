@@ -1,4 +1,4 @@
-# Hi, I'm Debika Choudhury 👋
+# Hi, I'm Debika Choudhury
 
 ## AI/ML Engineer | Data Engineer | Data Analyst
 
@@ -6,17 +6,17 @@ I recently graduated with a Master's in Applied Data Intelligence from San Jose 
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 MS in Applied Data Intelligence, San Jose State University
-- 💼 6+ years of professional experience in Analytics, Data Engineering, and Business Intelligence
-- 🤖 Building AI, Machine Learning, Large Language Model, and Data Engineering solutions
-- ☁️ Experience with AWS, Spark, Snowflake, Airflow, dbt, and Docker
-- 🌱 Passionate about production AI systems, autonomous agents, and scalable data platforms
+- MS in Applied Data Intelligence, San Jose State University
+- 6+ years of professional experience in Analytics, Data Engineering, and Business Intelligence
+- Building AI, Machine Learning, Large Language Models (LLMs), and Data Engineering solutions
+- Experience with AWS, Spark, Snowflake, Airflow, dbt, and Docker
+- Passionate about production AI systems, autonomous agents, and scalable data platforms
 
 ---
 
-## 🛠 Technical Skills
+## Technical Skills
 
 ### Programming
 Python • SQL • Git
@@ -38,16 +38,16 @@ Tableau • Power BI • Apache Superset
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-- 🤖 Multi-Agent Autonomous Workforce Assistant
-- 🧠 Brain Tumor Segmentation using Meta-Learning
-- 🎾 Tennis Analytics Data Warehouse
-- 🐦 BirdCLEF 2026 Audio Classification
+- Multi-Agent Autonomous Workforce Assistant
+- Brain Tumor Segmentation using Meta-Learning
+- Tennis Analytics Data Warehouse
+- BirdCLEF 2026 Audio Classification
 
 ---
 
-## 🎯 Current Interests
+## Current Interests
 
 - AI/ML Engineering
 - Large Language Models (LLMs)
@@ -58,7 +58,7 @@ Tableau • Power BI • Apache Superset
 
 ---
 
-## 📫 Connect with Me
+## Connect with Me
 
 - LinkedIn: https://www.linkedin.com/in/debch/
 - Email: debika.choudhury@sjsu.edu
